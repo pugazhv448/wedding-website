@@ -188,7 +188,7 @@ function App() {
             initial={{ opacity: 0, scale: 0.8, filter: "blur(10px)" }}
             animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
             transition={{ duration: 2, ease: "easeOut", delay: 0.5 }}
-            className="font-script italic text-6xl md:text-8xl lg:text-9xl mb-6 gold-gradient-text"
+            className="font-script italic text-5xl md:text-8xl lg:text-9xl mb-6 gold-gradient-text px-2"
           >
             Wedding Invitation
           </motion.h1>
@@ -226,11 +226,11 @@ function App() {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 1.5 }}
-            className="space-y-8 text-center max-w-4xl relative z-20 bg-black/10 p-10 rounded-3xl backdrop-blur-sm border border-gold/10"
+            className="space-y-6 md:space-y-8 text-center max-w-4xl relative z-20 bg-black/10 p-6 md:p-10 rounded-3xl backdrop-blur-sm border border-gold/10 mx-4"
           >
             <motion.div whileHover={{ scale: 1.05 }} transition={{ type: "spring", stiffness: 300 }}>
-              <h2 className="font-script text-5xl md:text-7xl gold-gradient-text">G. Prabu, B.TECH</h2>
-              <p className="font-body text-lg md:text-xl text-cream/70 mt-3 tracking-widest uppercase text-sm">
+              <h2 className="font-script text-4xl md:text-6xl gold-gradient-text">G. Prabu, B.TECH</h2>
+              <p className="font-body text-sm md:text-xl text-cream/70 mt-2 md:mt-3 tracking-widest uppercase">
                 Son of Mr. P. GomathiNayagam & Mrs. G. Muthulakshmi
               </p>
             </motion.div>
@@ -258,8 +258,8 @@ function App() {
             </div>
             
             <motion.div whileHover={{ scale: 1.05 }} transition={{ type: "spring", stiffness: 300 }}>
-              <h2 className="font-script text-5xl md:text-7xl gold-gradient-text">S.P. Kaaviya, B.TECH</h2>
-              <p className="font-body text-lg md:text-xl text-cream/70 mt-3 tracking-widest uppercase text-sm">
+              <h2 className="font-script text-4xl md:text-6xl gold-gradient-text">S.P. Kaaviya, B.TECH</h2>
+              <p className="font-body text-sm md:text-xl text-cream/70 mt-2 md:mt-3 tracking-widest uppercase">
                 Daughter of Mr. S.Peranandam & Mrs. S.Vijaya
               </p>
             </motion.div>
@@ -447,22 +447,13 @@ function App() {
               Near & Dear Relatives, Friends & Well Wishers
             </p>
             <div className="pt-16 pb-8">
-              <h2 className="font-script text-6xl md:text-8xl gold-gradient-text italic drop-shadow-lg">We wait for your presence!</h2>
+              <h2 className="font-script text-5xl md:text-8xl gold-gradient-text italic drop-shadow-lg px-2">We wait for your presence!</h2>
             </div>
           </motion.div>
           <DecorativeDivider />
         </section>
 
       </main>
-      
-      {/* Floating Music Button */}
-      <motion.button 
-        whileHover={{ scale: 1.1 }}
-        whileTap={{ scale: 0.9 }}
-        className="fixed bottom-6 right-6 w-14 h-14 bg-gold rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(212,175,55,0.6)] z-50 text-purple-900 border-2 border-white/30"
-      >
-        <span className="text-2xl animate-pulse">🎵</span>
-      </motion.button>
       
       {/* Footer */}
       <footer className="text-center py-12 font-body text-gold/60 border-t border-gold/10 relative z-20 bg-black/40 backdrop-blur-md">
